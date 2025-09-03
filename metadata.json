@@ -1,0 +1,5 @@
+{
+  "name": "Countdown Timer",
+  "description": "A visually appealing countdown timer component built with React and Tailwind CSS, displaying the time remaining until a specified target date.",
+  "requestFramePermissions": []
+}
